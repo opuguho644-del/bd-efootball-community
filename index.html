@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BD E FOOTBALL COMMUNITY</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#07111f;color:white;font-family:Arial,sans-serif}
+header{background:#0d1c32;padding:22px 16px;text-align:center;border-bottom:2px solid #168cff}
+header h1{color:#42a5ff;font-size:25px}
+header p{color:#b8cce5;margin-top:8px;font-size:12px}
+nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;padding:17px;background:#10233d}
+nav a{color:white;text-decoration:none;font-size:13px}
+.hero{text-align:center;padding:65px 18px;background:linear-gradient(140deg,#102c50,#07111f)}
+.hero h2{font-size:30px;margin-bottom:15px}
+.hero span{color:#39a6ff}
+.hero p{color:#c3d2e5;line-height:1.7}
+.btn{display:inline-block;background:#168cff;color:white;padding:13px 24px;border-radius:7px;text-decoration:none;margin-top:22px;font-weight:bold}
+section{padding:35px 18px;max-width:900px;margin:auto}
+h2.title{color:#45a7ff;text-align:center;margin-bottom:23px}
+.card{background:#11243d;padding:20px;border-radius:12px;margin:13px 0;border:1px solid #24476c}
+.card h3{margin-bottom:10px;color:#60b4ff}
+.card p{color:#d0dbea;line-height:1.7;font-size:14px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;background:#07172b;border:1px solid #345675;color:white;border-radius:7px}
+button{background:#168cff;color:white;border:0;padding:14px;width:100%;border-radius:7px;font-weight:bold;margin-top:10px}
+footer{text-align:center;background:#10233d;padding:25px;color:#b8cce5;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚽ BD E FOOTBALL</h1>
+<p>OFFICIAL GAMING COMMUNITY</p>
+</header>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#tournament">TOURNAMENT</a>
+<a href="#rules">RULES</a>
+<a href="#register">REGISTER</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>WELCOME TO <span>BD E FOOTBALL</span></h2>
+<p>Bangladesh's eFootball Gaming Community.<br>
+Play • Compete • Win</p>
+<a href="#tournament" class="btn">EXPLORE TOURNAMENT</a>
+</div>
+
+<section id="tournament">
+<h2 class="title">🏆 TOURNAMENTS</h2>
+<div class="card">
+<h3>🔥 Upcoming Tournament</h3>
+<p>Get ready to compete with other eFootball players.</p>
+<p>Status: Coming Soon</p>
+</div>
+<div class="card">
+<h3>⚔️ 1 VS 1 Championship</h3>
+<p>Challenge your opponent and prove your skills.</p>
+<p>Status: Coming Soon</p>
+</div>
+</section>
+
+<section id="rules">
+<h2 class="title">📋 TOURNAMENT RULES</h2>
+<div class="card">
+<p>1. Use your own eFootball account.</p>
+<p>2. One player can use only one account.</p>
+<p>3. Respect all players and admins.</p>
+<p>4. Follow the match schedule.</p>
+<p>5. Submit genuine match results.</p>
+<p>6. Admin decisions must be respected.</p>
+</div>
+</section>
+
+<section id="register">
+<h2 class="title">📝 PLAYER REGISTRATION</h2>
+<div class="card">
+<form onsubmit="event.preventDefault();alert('Registration form demo. Online submission is not connected yet.');">
+<input type="text" placeholder="Your Name" required>
+<input type="text" placeholder="eFootball Username" required>
+<input type="text" placeholder="eFootball User ID" required>
+<select required>
+<option value="">Select Platform</option>
+<option>Android</option>
+<option>iOS</option>
+</select>
+<button type="submit">SUBMIT REGISTRATION</button>
+</form>
+</div>
+</section>
+
+<footer>
+<h3>⚽ BD E FOOTBALL COMMUNITY</h3>
+<p>Play • Compete • Win</p>
+<p>© 2026 BD E FOOTBALL COMMUNITY</p>
+</footer>
+
+</body>
+</html>
